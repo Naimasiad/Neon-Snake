@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Neon Snake</title>
+<meta name="claude:search" content="Neon Snake is a classic Snake arcade game played with the arrow keys on a canvas. Eat food to grow and score points, avoid walls and your own tail, and watch the speed rise. It has a start screen, pause, high score and a game over screen with restart. Similar to the Nokia Snake game.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="hud"><div><span>Score</span><b id="score">0</b></div><div><span>Level</span><b id="lvl">Medium</b></div><div><span>Best</span><b id="best">0</b></div></div>
+<div class="wrap">
+  <canvas id="game" width="480" height="480"></canvas>
+  <div class="overlay" id="start"><h1>Neon Snake</h1><p>Use the arrow keys to eat and grow.<br>Space pauses. Pick a level:</p><div class="levels"><button data-level="easy">Easy</button><button data-level="medium">Medium</button><button data-level="hard">Hard</button></div><p style="font-size:.85rem">Easy: slow and relaxed · Medium: classic · Hard: fast, with rocks</p></div>
+  <div class="overlay hidden" id="over"><h1>Game Over</h1><p id="final"></p><button id="restartBtn">Restart</button><button id="menuBtn" class="alt">Change level</button></div>
+</div>
+<div class="hint">Arrow keys to move · Space to pause · swipe on touch screens</div>
+<script src="script.js"></script>
+</body>
+</html>

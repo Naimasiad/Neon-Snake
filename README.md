@@ -1,11 +1,20 @@
+
 # 🐍 Neon Snake
 
 A classic Snake game that runs in the browser, built with plain **HTML, CSS and JavaScript** and the `<canvas>` element. No frameworks, no build step, no dependencies.
 
+## Live Demo
+
+Play the game: [Neon Snake](https://neon-snake-52m3.netlify.app)
+
+## GitHub Repository
+
+Source code: [Neon Snake on GitHub](https://github.com/Naimasiad/Neon-Snake)
+
 ## Features
 
 - Arrow key controls (swipe controls on touch screens)
-- Three difficulty levels: **Easy**, **Medium** and **Hard**
+- Three difficulty levels: **Easy**, **Medium**, and **Hard**
 - Smooth movement: the game logic runs at a fixed rate while the canvas redraws every frame
 - The snake speeds up gradually with every food you eat
 - Live score and a separate best score for each level (saved in the browser)
@@ -15,18 +24,18 @@ A classic Snake game that runs in the browser, built with plain **HTML, CSS and 
 
 ## Difficulty Levels
 
-| Level  | Starting speed | Speed-up per food | Fastest speed | Extras       |
-|--------|----------------|-------------------|---------------|--------------|
-| Easy   | Very slow      | Very gentle       | Relaxed       | None         |
-| Medium | Slow           | Gentle            | Moderate      | None         |
-| Hard   | Moderate       | Gentle            | Fast          | 8 rock walls |
+| Level | Starting speed | Speed-up per food | Fastest speed | Extras |
+|---|---|---|---|---|
+| Easy | Very slow | Very gentle | Relaxed | None |
+| Medium | Slow | Gentle | Moderate | None |
+| Hard | Moderate | Gentle | Fast | 8 rock walls |
 
 ## How to Play
 
 1. Choose a level on the start screen.
 2. Use the **arrow keys** to steer the snake.
 3. Eat the red food to grow and earn 10 points.
-4. Avoid the walls, rocks (Hard level) and your own tail.
+4. Avoid the walls, rocks (Hard level), and your own tail.
 5. Press **Space** to pause or resume.
 
 ## Run It Locally
@@ -36,14 +45,13 @@ A classic Snake game that runs in the browser, built with plain **HTML, CSS and 
 3. Open `index.html` in any modern browser.
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
-# then open index.html in your browser
+git clone https://github.com/Naimasiad/Neon-Snake.git
+cd Neon-Snake
 ```
 
 ## Project Structure
 
-```
+```text
 ├── index.html   # Page structure and screens
 ├── style.css    # Styling and light/dark theme
 └── script.js    # Game loop, input, collisions, levels, scoring
